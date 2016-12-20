@@ -13,18 +13,27 @@ The dialogue has been argued for half a century (cartoon above is Pogo, 1971 Ear
 It's urgent we stop the lies, denial and bickering over details and courageously become Part Of the Solution, become  a Value 2 Society - participating every Wednesday as a "Citizen Of Conscience" of the "Republic Of Conscience".
 
 ## "CHANGE WEDNESDAY" is the day we do 3 things - SMILE, CHANGE and UNPLUG.
+![](http://worldsustainability.org/wp-content/uploads/2016/11/CLIMATE1-1.jpg)
 
 ![](http://www.republicofconscience.com/wp-content/uploads/2013/12/ChangeWEDNESDAY_Arabic.gif)
 
-### Join us in developing a REVOLUTIONARY SOCIAL CREDIT SYSTEM 
+### Join us in developing a REVOLUTIONARY SOCIAL CREDIT SYSTEM on the BLOCKCHAIN:
+![](http://www.republicofconscience.com/wp-content/uploads/2013/12/BLOCKCHAIN02-768x576.jpg)
 
-- V2S - 
 
-Value 2 Society 
+
+
+
+**- V2S - **
+***
+
+
+**Value 2 Society** 
 
 to bring balance back to the world.
 
 [World Sustainability Website](http://www.WorldSustainability.org) 
+
 [Republic of Conscience](http://www.republicofconscience.com)
 
 
@@ -32,3 +41,6 @@ to bring balance back to the world.
 
 
 
+
+***
+1. 1. 1. 
