@@ -1,4 +1,4 @@
-# Welcome to the world of the **Republic Of Conscience**.
+# Welcome to the **Republic Of Conscience**.
 
 Clearly, we're entering a new era on the planet, an era of imbalance.
 While the planet has always been in perfect harmony with itself
@@ -16,7 +16,7 @@ It's urgent we stop the lies, denial and bickering over details and courageously
 
 ![](http://www.republicofconscience.com/wp-content/uploads/2013/12/ChangeWEDNESDAY_Arabic.gif)
 
-Join us in developing a SOCIAL CREDIT SYSTEM - V2S - Value 2 Society to bring balance back to the world.
+### Join us in developing a SOCIAL CREDIT SYSTEM - V2S - Value 2 Society to bring balance back to the world.
 
 [World Sustainability Website](http://www.WorldSustainability.org) 
 [Republic of Conscience](http://www.republicofconscience.com)
