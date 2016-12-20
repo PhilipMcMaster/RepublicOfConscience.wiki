@@ -1,0 +1,1 @@
+The Republic Of Conscience is an OPEN SOURCE PROJECT, bringing the world back into balance - 3 Fingers at a time. 
