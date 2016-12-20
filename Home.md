@@ -1,4 +1,4 @@
-# Welcome to the **Republic Of Conscience**.
+# Welcome to the **Republic Of Conscience Wiki**.
 
 Clearly, we're entering a new era on the planet, an era of imbalance.
 While the planet has always been in perfect harmony with itself
